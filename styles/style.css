@@ -1,5 +1,9 @@
 /* ===== Общие утилиты ===== */
 
+body {
+  font-family: 'Raleway', Arial, sans-serif;
+}
+
 .overlay {
   position: absolute;
   inset: 0;
