@@ -35,7 +35,7 @@ body {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 88px 50px;
+  padding: 90px 50px;
 }
 
 .header__menu {
