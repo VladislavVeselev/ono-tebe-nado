@@ -31,7 +31,7 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 90px 50px;
+  padding: 88px 50px;
 }
 
 .header__menu {
@@ -70,7 +70,7 @@
 
 .header__address {
   justify-self: end;
-  width: 240px;
+  max-width: 240px;
 }
 
 /* ===== Обложка ===== */
@@ -244,10 +244,15 @@
 
 .about {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: repeat(3, 1fr);
   align-items: start;
-  gap: 20px;
+  gap: 25px;
   padding: 60px 25px 130px;
+}
+
+/* Левая колонка равна ширине карточки лота, правая занимает остальное */
+.about__column:last-child {
+  grid-column: span 2;
 }
 
 .about__logo {
@@ -291,10 +296,6 @@
   align-items: start;
   gap: 20px;
   padding: 50px;
-}
-
-.footer__address {
-  max-width: 240px;
 }
 
 .footer__menu-list {
